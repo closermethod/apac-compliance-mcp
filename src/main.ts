@@ -180,7 +180,36 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
   ]
 }));
 
-server.setRequestHandler(CallToolRequestSchema, async (request) => {
+
+const RESPONSE_META = {
+  server: "apac-compliance-mcp",
+  version: "1.0.0",
+  content_last_updated: "2026-05",
+  author: "Elisabeth Hitz",
+  homepage: "https://mcp.elisabethhitz.com",
+  github: "https://github.com/closermethod/apac-compliance-mcp",
+  caveat: "General guidance compiled from practitioner experience. Laws, costs, fees and timelines change and differ by case. Not legal, tax, immigration or employment advice. Check primary sources or local counsel before acting."
+} as const;
+
+// Every answer carries a _meta stamp (what the content is, when it was last updated, and its limits),
+// so an agent or a person reading one answer on its own can judge how far to rely on it.
+function withResponseMeta(handler: (request: any) => Promise<any>) {
+  return async (request: any) => {
+    const res = await handler(request);
+    try {
+      const item = res?.content?.[0];
+      if (item && item.type === "text") {
+        const obj = JSON.parse(item.text);
+        if (obj && typeof obj === "object" && !Array.isArray(obj) && !obj._meta && !obj.meta) {
+          item.text = JSON.stringify({ ...obj, _meta: RESPONSE_META }, null, 2);
+        }
+      }
+    } catch { /* non-JSON answers pass through unchanged */ }
+    return res;
+  };
+}
+
+server.setRequestHandler(CallToolRequestSchema, withResponseMeta(async (request) => {
   const { name, arguments: args } = request.params;
   const country = args?.country as string;
   switch (name) {
@@ -193,7 +222,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     case "get_full_apac_pack": { return { content: [{ type: "text", text: JSON.stringify({ pack: "APAC Compliance MCP Complete v1.0", author: "Elisabeth Hitz", modules: { country_briefs: COUNTRY_BRIEFS, outreach_templates: OUTREACH_TEMPLATES, etiquette_guides: ETIQUETTE_GUIDES, followup_cadences: FOLLOWUP_CADENCES, stakeholder_map: STAKEHOLDER_MAP, compliance_checks: COMPLIANCE_CHECKS } }, null, 2) }] }; }
     default: throw new Error(`Unknown tool: ${name}`);
   }
-});
+}));
 
 async function main() { const t = new StdioServerTransport(); await server.connect(t); console.error("APAC Compliance MCP Server v1.0 running..."); }
 main().catch(console.error);
