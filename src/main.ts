@@ -12,7 +12,7 @@ const COUNTRY_BRIEFS: Record<string, any> = {
   japan: {
     market: "Japan", flag: "🇯🇵",
     buyer_psychology: "Lifetime employment culture. Consensus-driven (nemawashi/ringi). Risk-averse, formality-first, long-term relationship oriented. Decisions never rushed.",
-    communication_style: "Highly formal at first. Use proper honorifics (-san, -sama). Bow culture even on Zoom. Indirect communication — 'maybe difficult' = no.",
+    communication_style: "Highly formal at first. Use proper honorifics (-san, -sama). Bow culture even on Zoom. Indirect communication, 'maybe difficult' = no.",
     what_works: ["Patience over months/years for enterprise","Detailed documentation in Japanese","Senior-to-senior introductions (the meishi exchange protocol)","Kaisya-name-first introductions, surname-only thereafter","Group consensus building before final 'yes'","Quality and precision over speed"],
     what_kills_deals: ["Direct 'will you buy?' questions","Western pressure tactics","Rushing the relationship","Showing impatience","First-name basis without invitation","English-only communication for traditional industries"],
     sales_cycle: "6-18 months for enterprise. 3-9 months for SMB. Decisions involve nemawashi (groundwork) + ringi (formal proposal circulation).",
@@ -29,13 +29,13 @@ const COUNTRY_BRIEFS: Record<string, any> = {
     sales_cycle: "1-3 months SMB, 3-6 months enterprise. Among the fastest in APAC.",
     compliance_note: "PDPA (Personal Data Protection Act). DNC Registry for marketing. Spam Control Act on email.",
     optimal_outreach_times: "Tuesday-Thursday, 10am-12pm or 2pm-5pm SGT. Government calendar = many public holidays.",
-    seasonal_warnings: "Chinese New Year (Jan/Feb), Hari Raya, Deepavali — check Singapore public holidays."
+    seasonal_warnings: "Chinese New Year (Jan/Feb), Hari Raya, Deepavali, check Singapore public holidays."
   },
   korea: {
     market: "South Korea", flag: "🇰🇷",
     buyer_psychology: "Hierarchical (chaebol culture). Relationship-driven (jeong). Confucian respect for age/status. Quality and brand obsessed.",
     communication_style: "Formal initially, with proper honorifics (-님). 'Ppalli ppalli' (fast fast) culture but hierarchy must be respected. Drinking culture for relationship building.",
-    what_works: ["Senior-to-senior introductions","Demonstrating commitment to long-term presence","Korean-language materials for non-international companies","Using 'we' over 'I' (collectivism)","Brand-name customer references","Patient persistence — they test commitment"],
+    what_works: ["Senior-to-senior introductions","Demonstrating commitment to long-term presence","Korean-language materials for non-international companies","Using 'we' over 'I' (collectivism)","Brand-name customer references","Patient persistence, they test commitment"],
     what_kills_deals: ["Disrespecting hierarchy (skipping levels)","Refusing dinner/drinking culture invitations","Being too casual","English-only outreach for traditional Korean firms","Rushing past pleasantries"],
     sales_cycle: "3-9 months for enterprise. Chaebol decisions can take 12+ months. SMB faster (1-3 mo).",
     compliance_note: "Personal Information Protection Act (PIPA). Strict on cross-border transfer. KCC enforcement.",
@@ -44,8 +44,8 @@ const COUNTRY_BRIEFS: Record<string, any> = {
   },
   india: {
     market: "India", flag: "🇮🇳",
-    buyer_psychology: "Relationship-driven, price-sensitive, consensus-oriented. Family-business culture in many sectors. Long meetings, lots of follow-up. Federal — state variations matter (Mumbai vs Bangalore vs Delhi vs Chennai).",
-    communication_style: "Warm and personal. English fluent in business contexts. Indirect 'no' — 'we'll think about it' often means no. Negotiation expected.",
+    buyer_psychology: "Relationship-driven, price-sensitive, consensus-oriented. Family-business culture in many sectors. Long meetings, lots of follow-up. Federal, state variations matter (Mumbai vs Bangalore vs Delhi vs Chennai).",
+    communication_style: "Warm and personal. English fluent in business contexts. Indirect 'no', 'we'll think about it' often means no. Negotiation expected.",
     what_works: ["Building personal rapport before business","Flexible pricing (negotiation IS expected)","Mobile-first outreach (WhatsApp business common)","Local references in same city/region","Showing patience with bureaucracy","Handling multi-stakeholder approvals"],
     what_kills_deals: ["Inflexibility on pricing/terms","Ignoring relationship investment","Skipping the small talk","Not understanding state-level differences","Underestimating procurement length"],
     sales_cycle: "3-9 months. Government-related: 6-18 months. Procurement complex.",
@@ -55,10 +55,10 @@ const COUNTRY_BRIEFS: Record<string, any> = {
   },
   australia: {
     market: "Australia", flag: "🇦🇺",
-    buyer_psychology: "Direct, egalitarian, anti-hierarchy. 'Tall poppy syndrome' — distrust self-promotion. Practical, value-driven.",
+    buyer_psychology: "Direct, egalitarian, anti-hierarchy. 'Tall poppy syndrome', distrust self-promotion. Practical, value-driven.",
     communication_style: "Casual-direct. First names always. Humor and self-deprecation valued. No corporate fluff.",
     what_works: ["Casual confidence (not arrogant)","Australian / NZ case studies","Cricket/footy references appropriate","Practical demos over slides","Beer-with-the-boss informality at senior levels","Respecting work-life balance"],
-    what_kills_deals: ["Bragging or excessive self-promotion","Formal corporate-speak","Ignoring the 'fair go' value","Calling outside business hours","Being too American (sales-y) — they smell it instantly"],
+    what_kills_deals: ["Bragging or excessive self-promotion","Formal corporate-speak","Ignoring the 'fair go' value","Calling outside business hours","Being too American (sales-y), they smell it instantly"],
     sales_cycle: "2-4 months SMB, 4-8 months enterprise. Federal/state govt slower.",
     compliance_note: "Privacy Act 1988 + Australian Privacy Principles. Spam Act 2003 for email. Do Not Call Register.",
     optimal_outreach_times: "Tue-Thu, 9-11am or 1-4pm AEST. Avoid Friday afternoons + school holidays.",
@@ -79,7 +79,7 @@ const COUNTRY_BRIEFS: Record<string, any> = {
     market: "Taiwan", flag: "🇹🇼",
     buyer_psychology: "Tech-heavy economy (TSMC and ecosystem). Relationship-warm, less hierarchical than Korea/Japan but more than HK. Mandarin-Taiwanese bilingual.",
     communication_style: "Friendly-formal. Use of LINE messenger common in business. Mandarin Chinese standard for traditional firms.",
-    what_works: ["Tech-supply-chain references","Traditional Mandarin (NOT simplified)","LINE messenger for follow-ups","Building genuine relationships","Patience and politeness","Foodie culture — meals matter"],
+    what_works: ["Tech-supply-chain references","Traditional Mandarin (NOT simplified)","LINE messenger for follow-ups","Building genuine relationships","Patience and politeness","Foodie culture, meals matter"],
     what_kills_deals: ["Simplified Chinese characters (signals mainland)","Calling Taiwan 'China' (sensitive)","Pushing too hard","Skipping the meal invitation","Ignoring tech-stack alignment"],
     sales_cycle: "2-6 months SMB, 4-9 months enterprise.",
     compliance_note: "Personal Data Protection Act (PDPA). Spam regulations under Telecommunications Act.",
@@ -95,7 +95,7 @@ const COUNTRY_BRIEFS: Record<string, any> = {
     sales_cycle: "4-10 months SMB, 6-12 months enterprise. Lots of meetings.",
     compliance_note: "Personal Data Protection Law (PDP) 2022. ITE Law on electronic transactions. KOMINFO regulations.",
     optimal_outreach_times: "Tue-Thu, 9am-11am or 1pm-3pm WIB (avoid prayer times: ~12-1pm, ~3-3:30pm).",
-    seasonal_warnings: "Ramadan (varies, lunar) — slow business hours. Eid al-Fitr week. Lunar New Year for Chinese-Indonesian firms."
+    seasonal_warnings: "Ramadan (varies, lunar), slow business hours. Eid al-Fitr week. Lunar New Year for Chinese-Indonesian firms."
   }
 };
 
@@ -113,23 +113,23 @@ const OUTREACH_TEMPLATES: Record<string, Record<string, any>> = {
     cold_email: { subject: "Quick chat about [topic] for [Company]?", body: "Hello [Name],\n\nHope you're doing well. I came across [Company] and was impressed by [specific observation].\n\nWe help [industry] companies in India with [outcome]. Pricing is flexible and we work with companies of all sizes.\n\nWould a 15-min call work? I'm flexible on timing.\n\nWarm regards,\n[Your name]", psychology: "Warmth + flexibility on pricing (expected) + 'flexible on timing' shows respect." }
   },
   australia: {
-    cold_email: { subject: "G'day [Name] — quick Q", body: "G'day [Name],\n\nNoticed [Company] is doing [specific thing] — really impressive.\n\nWe help similar Aussie businesses with [outcome]. No fluff. Worth a quick chat?\n\nCheers,\n[Your name]", psychology: "G'day opener (used naturally), no fluff, 'cheers' close. Casual confidence." }
+    cold_email: { subject: "G'day [Name], quick Q", body: "G'day [Name],\n\nNoticed [Company] is doing [specific thing], really impressive.\n\nWe help similar Aussie businesses with [outcome]. No fluff. Worth a quick chat?\n\nCheers,\n[Your name]", psychology: "G'day opener (used naturally), no fluff, 'cheers' close. Casual confidence." }
   },
   hongkong: {
-    cold_email: { subject: "Quick — [Company] + [outcome]?", body: "Hi [Name],\n\nFollowing [Company]'s recent [trigger]. We work with similar HK firms on [outcome] — quick numbers from a recent client: [result].\n\nWorth 15 min this week?\n\nBest,\n[Your name]", psychology: "Numbers-driven, fast-paced, time-respecting." }
+    cold_email: { subject: "Quick, [Company] + [outcome]?", body: "Hi [Name],\n\nFollowing [Company]'s recent [trigger]. We work with similar HK firms on [outcome], quick numbers from a recent client: [result].\n\nWorth 15 min this week?\n\nBest,\n[Your name]", psychology: "Numbers-driven, fast-paced, time-respecting." }
   },
   taiwan: {
     cold_email: { subject: "[Company] 您好", body: "您好 [Name],\n\n[Company] regarding [specific topic]. We work with similar Taiwan tech firms on [outcome].\n\nWould a brief LINE call or meeting work for you?\n\n敬上,\n[Your name]", psychology: "Traditional Mandarin opener. Mention LINE (preferred messenger)." }
   },
   indonesia: {
-    cold_email: { subject: "Salam [Name] — [topic]", body: "Salam Bapak/Ibu [Last Name],\n\nWe are reaching out regarding [specific topic]. We work with companies in [industry] on [outcome] and would welcome the opportunity to introduce ourselves.\n\nMay we schedule a brief meeting at your convenience?\n\nTerima kasih,\n[Your name]", psychology: "Bapak/Ibu (Mr/Mrs) formal address. Terima kasih (thank you)." }
+    cold_email: { subject: "Salam [Name], [topic]", body: "Salam Bapak/Ibu [Last Name],\n\nWe are reaching out regarding [specific topic]. We work with companies in [industry] on [outcome] and would welcome the opportunity to introduce ourselves.\n\nMay we schedule a brief meeting at your convenience?\n\nTerima kasih,\n[Your name]", psychology: "Bapak/Ibu (Mr/Mrs) formal address. Terima kasih (thank you)." }
   }
 };
 
 const ETIQUETTE_GUIDES: Record<string, any> = {
-  japan: { meishi_protocol: "Business cards exchanged with both hands, slight bow. Read the card carefully. Place it on the table during the meeting — never in pocket.", gift_culture: "Modest gifts when visiting (omiyage). Wrap matters more than content. Avoid sets of 4 (death).", drinking_culture: "Nomikai bonding important. Pour for others, never yourself. Refusal possible but signals distance.", silence: "Comfortable with silence — don't fill it." },
+  japan: { meishi_protocol: "Business cards exchanged with both hands, slight bow. Read the card carefully. Place it on the table during the meeting, never in pocket.", gift_culture: "Modest gifts when visiting (omiyage). Wrap matters more than content. Avoid sets of 4 (death).", drinking_culture: "Nomikai bonding important. Pour for others, never yourself. Refusal possible but signals distance.", silence: "Comfortable with silence, don't fill it." },
   singapore: { meishi_protocol: "Bilingual cards (English + Chinese for Chinese contacts) appreciated.", gift_culture: "Modest, practical gifts. Avoid clocks (Chinese), pork products, alcohol if Muslim.", communication: "Direct OK, but always with respect. 'Lah' OK after rapport." },
-  korea: { meishi_protocol: "Hand and receive cards with both hands, slight bow. Senior person initiates.", gift_culture: "Modest gifts, wrapped. Liquor (whiskey) appreciated for senior contacts. Avoid green hats (cultural taboo).", drinking_culture: "Soju/beer culture for relationship. Pour for others. 'One-shot' culture — pace yourself.", hierarchy: "Always defer to most senior person — eye contact, who speaks first, seating." },
+  korea: { meishi_protocol: "Hand and receive cards with both hands, slight bow. Senior person initiates.", gift_culture: "Modest gifts, wrapped. Liquor (whiskey) appreciated for senior contacts. Avoid green hats (cultural taboo).", drinking_culture: "Soju/beer culture for relationship. Pour for others. 'One-shot' culture, pace yourself.", hierarchy: "Always defer to most senior person, eye contact, who speaks first, seating." },
   india: { meeting_protocol: "Namaste greeting acceptable. Handshakes increasingly common. Family chat first.", gift_culture: "Modest gifts. Avoid leather (Hindu/Jain) and pork (Muslim). Sweets appreciated.", food_culture: "Vegetarianism common. Don't assume.", time_orientation: "Indian Standard Time = often delayed. Patience." },
   australia: { meeting_protocol: "First names immediately. Handshake firm. No bowing.", gift_culture: "Not really expected for business. Wine OK if invited home.", communication: "Casual humor. Banter expected. Self-deprecation appreciated." },
   hongkong: { meishi_protocol: "Bilingual (English + Traditional Chinese). Both hands.", gift_culture: "Avoid clocks, white flowers, sets of 4. Red appreciated for festivities.", food_culture: "Yum cha lunch meetings effective. Decline politely 3 times before accepting (cultural expectation)." },
@@ -141,7 +141,7 @@ const FOLLOWUP_CADENCES: Record<string, any> = {
   japan: { pacing: "Slow, formal. 7-14 day gaps. Multiple touches expected.", rules: ["Never push","Each follow-up should add value or ask permission","Long-term relationship orientation"] },
   singapore: { pacing: "Fast, 2-3 day gaps. Direct questions.", rules: ["Yes/no questions get answered","Respect time","Maximum 3-4 touches before backing off"] },
   korea: { pacing: "Patient but persistent. 5-7 day gaps. Multi-stakeholder.", rules: ["Always go through proper channels","Don't skip hierarchy","Use jeong (relational warmth)"] },
-  india: { pacing: "Multiple touches (5-10) expected. 4-7 day gaps. WhatsApp follow-ups acceptable.", rules: ["Persistence is normal — not annoying","Pricing flexibility communicated","Mobile-first"] },
+  india: { pacing: "Multiple touches (5-10) expected. 4-7 day gaps. WhatsApp follow-ups acceptable.", rules: ["Persistence is normal, not annoying","Pricing flexibility communicated","Mobile-first"] },
   australia: { pacing: "2-4 touches over 3 weeks. 5-7 day gaps. Casual.", rules: ["No corporate fluff","Respect work-life balance","Self-deprecation in follow-ups OK"] },
   hongkong: { pacing: "Fast, 2-4 day gaps.", rules: ["Numbers and references in every follow-up","Time-respect crucial","Speed signals seriousness"] },
   taiwan: { pacing: "Friendly-paced, 4-7 day gaps. LINE follow-ups acceptable.", rules: ["Maintain warmth","Reference shared meals or context","Don't pressure"] },
@@ -156,12 +156,12 @@ const STAKEHOLDER_MAP: Record<string, any> = {
 };
 
 const COMPLIANCE_CHECKS: Record<string, any> = {
-  japan: { framework: "Personal Information Protection Act (APPI) — recently strengthened. Cross-border transfer requires explicit consent.", regulator: "PPC (Personal Information Protection Commission)", risks: "Fines + reputational damage in name-and-shame culture", spam_law: "Specified Commercial Transactions Act + Anti-Spam Law" },
+  japan: { framework: "Personal Information Protection Act (APPI), recently strengthened. Cross-border transfer requires explicit consent.", regulator: "PPC (Personal Information Protection Commission)", risks: "Fines + reputational damage in name-and-shame culture", spam_law: "Specified Commercial Transactions Act + Anti-Spam Law" },
   singapore: { framework: "PDPA + Spam Control Act + Do Not Call (DNC) Registry", regulator: "PDPC", risks: "Fines up to S$1M + 3% turnover for serious breaches", spam_law: "Strict opt-in for SG numbers" },
   korea: { framework: "Personal Information Protection Act (PIPA)", regulator: "PIPC + KCC", risks: "High fines, name-and-shame, criminal liability for directors", spam_law: "K-ISMS + IT Network Act" },
   india: { framework: "DPDP Act 2023 + state-level laws", regulator: "Data Protection Board of India (forming)", risks: "Up to ₹250 crore fines for serious breaches", spam_law: "TRAI DLT registration for SMS/voice" },
-  australia: { framework: "Privacy Act 1988 + Australian Privacy Principles", regulator: "OAIC", risks: "Up to A$50M / 30% turnover for serious breaches (post-2022 reforms)", spam_law: "Spam Act 2003 — strict consent + identification" },
-  hongkong: { framework: "Personal Data Privacy Ordinance (PDPO)", regulator: "PCPD", risks: "Fines + criminal liability", spam_law: "Unsolicited Electronic Messages Ordinance — strict identification rules" },
+  australia: { framework: "Privacy Act 1988 + Australian Privacy Principles", regulator: "OAIC", risks: "Up to A$50M / 30% turnover for serious breaches (post-2022 reforms)", spam_law: "Spam Act 2003, strict consent + identification" },
+  hongkong: { framework: "Personal Data Privacy Ordinance (PDPO)", regulator: "PCPD", risks: "Fines + criminal liability", spam_law: "Unsolicited Electronic Messages Ordinance, strict identification rules" },
   taiwan: { framework: "Personal Data Protection Act (PDPA Taiwan version)", regulator: "MoJ + sector regulators", risks: "Fines + criminal liability for serious cases", spam_law: "Telecommunications Act + UEM rules" },
   indonesia: { framework: "PDP Law 2022 + ITE Law", regulator: "KOMINFO + future PDP Authority", risks: "Up to 2% global turnover fines + criminal", spam_law: "ITE Law + telco regulations" }
 };
